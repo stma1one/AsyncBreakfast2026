@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Episode1/Episode1.csproj" />
   <Project Path="Episode2/Episode2.csproj" />
+  <Project Path="Episode3/Episode3.csproj" />
+  <Project Path="Episode4/Episode4.csproj" />
 </Solution>
